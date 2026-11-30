@@ -11,7 +11,7 @@ Open to SWE / ML new grad roles — Dec 2026 🍵
 ## Previously
 - AI Intern at AVEVA [2026]
 - Automation & AI Strategy at LaBarre Oksnee [2025 - 2026]
-- AI Intern at RocketFrog.ai [2024]
+- AI Intern at RocketFrog.ai [2025]
 - Full-Stack Developer at [Commit the Change](https://github.com/ctc-uci), UCI [2024 - 2026]
 
 ## Highlighted Projects
